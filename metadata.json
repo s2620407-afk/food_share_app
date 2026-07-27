@@ -1,0 +1,6 @@
+{
+  "name": "소분소분 - 대학가 식재료 소분·나눔 플랫폼",
+  "description": "1인 가구 및 청년을 위한 AI 식재료 자동 인식, 소비기한 D-Day 계산 및 동네 물물교환·탄소절감 리포트 플랫폼",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
